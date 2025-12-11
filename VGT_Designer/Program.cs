@@ -5,6 +5,11 @@ using System.Windows.Forms;
 
 namespace VGT_Designer
 {
+    public enum Endianness
+    {
+        Big,
+        Little
+    }
     internal static class Program
     {
         /// <summary>
